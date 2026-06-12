@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- Drop shadow base -->
+  <rect x="36" y="48" width="440" height="420" rx="40" ry="40" fill="#5B9BD5" opacity="0.25"/>
+
+  <!-- Main white body -->
+  <rect x="28" y="44" width="440" height="420" rx="38" ry="38" fill="#EEF2F7"/>
+
+  <!-- Blue border frame -->
+  <rect x="28" y="44" width="440" height="420" rx="38" ry="38" fill="none" stroke="#4A90D9" stroke-width="16"/>
+
+  <!-- Gold / yellow header bar -->
+  <path d="M28 44 Q28 44 66 44 L446 44 Q468 44 468 66 L468 160 L28 160 L28 66 Q28 44 28 44 Z" fill="#F5C518"/>
+  <!-- Slight shadow under header -->
+  <rect x="28" y="150" width="440" height="14" fill="#E8B400" opacity="0.5"/>
+
+  <!-- Binding rings – left -->
+  <rect x="148" y="20" width="38" height="70" rx="19" ry="19" fill="#4A90D9"/>
+  <rect x="155" y="28" width="24" height="54" rx="12" ry="12" fill="#82BEF0"/>
+
+  <!-- Binding rings – right -->
+  <rect x="326" y="20" width="38" height="70" rx="19" ry="19" fill="#4A90D9"/>
+  <rect x="333" y="28" width="24" height="54" rx="12" ry="12" fill="#82BEF0"/>
+
+  <!-- Header horizontal line / date strip -->
+  <rect x="148" y="112" width="216" height="18" rx="9" ry="9" fill="#5BA3DC"/>
+
+  <!-- ── Calendar grid (3 rows × 4 cols) ── -->
+  <!-- Row 1 -->
+  <rect x="60"  y="188" width="80" height="70" rx="14" fill="#F5C518"/>
+  <rect x="60"  y="193" width="80" height="38" rx="10" fill="#E8AC00" opacity="0.45"/>
+
+  <rect x="166" y="188" width="80" height="70" rx="14" fill="#F5C518"/>
+  <rect x="166" y="193" width="80" height="38" rx="10" fill="#E8AC00" opacity="0.45"/>
+
+  <rect x="272" y="188" width="80" height="70" rx="14" fill="#F5C518"/>
+  <rect x="272" y="193" width="80" height="38" rx="10" fill="#E8AC00" opacity="0.45"/>
+
+  <rect x="378" y="188" width="80" height="70" rx="14" fill="#F5C518"/>
+  <rect x="378" y="193" width="80" height="38" rx="10" fill="#E8AC00" opacity="0.45"/>
+
+  <!-- Row 2 -->
+  <rect x="60"  y="278" width="80" height="70" rx="14" fill="#F5C518"/>
+  <rect x="60"  y="283" width="80" height="38" rx="10" fill="#E8AC00" opacity="0.45"/>
+
+  <rect x="166" y="278" width="80" height="70" rx="14" fill="#F5C518"/>
+  <rect x="166" y="283" width="80" height="38" rx="10" fill="#E8AC00" opacity="0.45"/>
+
+  <!-- Highlighted (today) cell – blue -->
+  <rect x="272" y="278" width="80" height="70" rx="14" fill="#4A90D9"/>
+  <rect x="272" y="283" width="80" height="38" rx="10" fill="#82BEF0" opacity="0.45"/>
+
+  <rect x="378" y="278" width="80" height="70" rx="14" fill="#F5C518"/>
+  <rect x="378" y="283" width="80" height="38" rx="10" fill="#E8AC00" opacity="0.45"/>
+
+  <!-- Row 3 -->
+  <rect x="60"  y="368" width="80" height="70" rx="14" fill="#F5C518"/>
+  <rect x="60"  y="373" width="80" height="38" rx="10" fill="#E8AC00" opacity="0.45"/>
+
+  <rect x="166" y="368" width="80" height="70" rx="14" fill="#F5C518"/>
+  <rect x="166" y="373" width="80" height="38" rx="10" fill="#E8AC00" opacity="0.45"/>
+
+  <rect x="272" y="368" width="80" height="70" rx="14" fill="#F5C518"/>
+  <rect x="272" y="373" width="80" height="38" rx="10" fill="#E8AC00" opacity="0.45"/>
+
+  <!-- Bottom-right folded corner -->
+  <path d="M468 464 L380 464 Q468 464 468 380 Z" fill="#B8D4EE"/>
+  <path d="M380 464 Q468 464 468 380" fill="none" stroke="#4A90D9" stroke-width="8"/>
+</svg>

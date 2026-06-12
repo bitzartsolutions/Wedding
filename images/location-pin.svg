@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- Shadow ellipse -->
+  <ellipse cx="256" cy="468" rx="90" ry="24" fill="#c8cdd3" opacity="0.7"/>
+  <!-- Pin body -->
+  <path d="M256 32C163.2 32 88 107.2 88 200c0 130.4 168 280 168 280s168-149.6 168-280C424 107.2 348.8 32 256 32z" fill="#EF3B2C"/>
+  <!-- Darker inner gradient on pin -->
+  <path d="M256 32C163.2 32 88 107.2 88 200c0 130.4 168 280 168 280s168-149.6 168-280C424 107.2 348.8 32 256 32z" fill="url(#pinGrad)" opacity="0.25"/>
+  <!-- Inner dark red circle -->
+  <circle cx="256" cy="196" r="72" fill="#B71C1C"/>
+  <!-- Subtle highlight on circle -->
+  <circle cx="235" cy="172" r="22" fill="#EF5350" opacity="0.35"/>
+  <defs>
+    <radialGradient id="pinGrad" cx="40%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#fff" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#000" stop-opacity="0.2"/>
+    </radialGradient>
+  </defs>
+</svg>
